@@ -1,1 +1,1 @@
-"print('Calculator App: Version 1')" 
+"print('Calculator App: Basic Mode')" 
